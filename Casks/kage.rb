@@ -7,7 +7,7 @@ cask "kage" do
   desc "Native macOS menu bar network stealth and telemetry shield"
   homepage "https://gitlab.com/YKupriyanov/Kage"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Kage.app"
 

@@ -7,6 +7,7 @@ Official Homebrew Tap for **[Kage (`影`)](https://gitlab.com/YKupriyanov/Kage)*
 ### Via GitLab Tap
 ```bash
 brew tap YKupriyanov/tap https://gitlab.com/YKupriyanov/homebrew-tap.git
+brew trust YKupriyanov/tap
 brew install --cask kage
 ```
 
